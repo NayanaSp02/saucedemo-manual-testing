@@ -27,7 +27,7 @@ To identify functional defects and document them with clear reproduction steps a
 - Supporting screenshots and screen recordings.
 
 ## Bug Report
-[View the complete SauceDemo Bug Report](./SauceDemo_Manual_Testing_Bug_Report.pdf)
+[View the complete SauceDemo Bug Report](./Nayana_SauceDemo_Bug_Report.pdf)
 
 ## Note
 This is an independent manual testing practice project conducted on the SauceDemo demo application.
